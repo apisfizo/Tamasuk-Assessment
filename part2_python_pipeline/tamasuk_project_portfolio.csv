@@ -1,0 +1,13 @@
+project_id,project_name,sector,stage,total_project_value_myr,tamasuk_equity_pct,tamasuk_equity_myr,co_investor,target_irr_pct,financial_close_date
+P001,Hospital Kuala Lumpur Central,Social Infrastructure,FM Operations,850000000,30.0,255000000,ACWA Power,8.2,2021-03-15
+P002,Solar Farm Kedah Phase 1,Sustainable Energy,Construction,1200000000,25.0,300000000,Masdar,9.5,2022-07-01
+P003,Highway North-South Extension,Transportation,Construction,3400000000,20.0,680000000,IJM Corporation,7.8,2023-01-20
+P004,Data Centre Cyberjaya,Data Centre,FM Operations,420000000,40.0,168000000,Microsoft,11.2,2020-11-10
+P005,Water Treatment Plant Selangor,Utilities,Construction,760000000,35.0,266000000,ACWA Power,8.8,2023-06-05
+P006,School Complex Johor,Social Infrastructure,FM Operations,310000000,45.0,139500000,Gamuda,7.2,2021-08-22
+P007,Solar Farm Sabah Phase 2,Sustainable Energy,Construction,980000000,30.0,294000000,Masdar,9.1,2023-09-14
+P008,LRT Extension Penang,Transportation,Financial Close,2100000000,22.0,462000000,Prasarana,8.4,2024-02-28
+P009,Desalination Plant Pahang,Utilities,Construction,640000000,28.0,179200000,ACWA Power,8.6,2024-01-10
+P010,Hospital Penang Specialist,Social Infrastructure,Bid & Development,920000000,25.0,230000000,Ramsay Health,7.9,
+P011,Logistics Hub Port Klang,Transportation,FM Operations,550000000,38.0,209000000,Westports,8.0,2022-04-18
+P012,Biomass Power Plant Sarawak,Sustainable Energy,Bid & Development,430000000,35.0,150500000,Tenaga Nasional,9.8,

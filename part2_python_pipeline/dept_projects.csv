@@ -1,0 +1,16 @@
+project_id,milestone_name,planned_date,actual_date,milestone_status,contractor
+P002,Foundation Works,2026-02-28,2026-03-10,Completed,Gamuda Berhad
+P002,Superstructure,2026-05-31,,In Progress,Gamuda Berhad
+P002,Solar Panel Installation,2026-08-31,,Not Started,Suntech Power
+P003,Earthworks & Grading,2026-01-31,2026-01-28,Completed,IJM Corporation
+P003,Piling Works,2026-04-30,2026-06-15,Delayed,IJM Corporation
+P003,Bridge Superstructure,2026-07-31,,Not Started,IJM Corporation
+P005,Civil Foundation,2026-03-15,2026-03-20,Completed,Puncak Niaga
+P005,Pipe Installation,2026-06-30,,Delayed,Puncak Niaga
+P005,Mechanical Testing,2026-09-30,,Not Started,Puncak Niaga
+P007,Site Clearing,2026-01-15,2026-01-12,Completed,Suntech Power
+P007,Mounting Structure,2026-05-31,2026-06-20,Delayed,Suntech Power
+P007,Inverter Installation,2026-08-15,,Not Started,Suntech Power
+P009,Intake Works,2026-04-30,2026-05-02,Completed,Puncak Niaga
+P009,Membrane Unit Assembly,2026-07-31,,In Progress,Puncak Niaga
+P009,Commissioning,2026-10-31,,Not Started,Puncak Niaga

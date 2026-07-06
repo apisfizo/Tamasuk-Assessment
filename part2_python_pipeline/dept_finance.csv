@@ -1,0 +1,10 @@
+project_id,report_month,budget_myr,actual_spend_myr,cost_category,approved_by
+P001,2026-05-01,4200000,4050000,Operations & Maintenance,Ahmad Razif
+P002,2026-05-01,18500000,21300000,Civil Works,Lee Mei Ling
+P003,2026-05-01,42000000,39800000,Civil Works,Rajesh Kumar
+P004,2026-05-01,3100000,3250000,IT Infrastructure,Ahmad Razif
+P005,2026-05-01,11000000,10400000,Mechanical & Electrical,Lee Mei Ling
+P006,2026-05-01,2800000,2800000,Operations & Maintenance,Rajesh Kumar
+P007,2026-05-01,14200000,16900000,Civil Works,Ahmad Razif
+P009,2026-05-01,9500000,9100000,Mechanical & Electrical,Lee Mei Ling
+P011,2026-05-01,5600000,5950000,Operations & Maintenance,Rajesh Kumar
