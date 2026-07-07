@@ -23,13 +23,13 @@ This workspace is designed to transform isolated, manual departmental data silos
 
 ## Quickstart Workspace Execution Guide
 
-# 1. Initialize environment properties and packages
+### 1. Initialize environment properties and packages
 cd part2_python_pipeline
 pip install -r requirements.txt
 
-# 2. Execute the data ingestion and transformation pipeline
+### 2. Execute the data ingestion and transformation pipeline
 python main.py
 
-# 3. Initialize and boot the executive AI agent interface
+### 3. Initialize and boot the executive AI agent interface
 cd ../part4_ai_agent
 python agent_system.py
