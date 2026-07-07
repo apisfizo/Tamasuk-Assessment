@@ -5,9 +5,6 @@
 ---
 
 ## 1. Power BI Internal Data Model Architecture
-Loading a flat, wide denormalized dataset directly into Power BI creates critical granularity mismatches by forcing monthly financial snapshots, atomic construction milestones, and multi-line facility asset contracts onto the same evaluation row.
-
-To maximize performance within Microsoft Fabric’s VertiPaq storage engine and guarantee clean filter propagation, the data model inside Power BI is normalized into a highly performant **Star Schema**:
 
 ### Dimension Tables
 1.  **`Dim_Project`**: Contains master descriptive project attributes. 
@@ -107,21 +104,28 @@ CALCULATE(
 ---
 
 ## 4. Visual Layout & Canvas Architecture
-[cite_start]The dashboard utilizes an executive Z-pattern grid layout to prioritize critical portfolio exceptions[cite: 64]:
+The dashboard utilizes an executive Z-pattern grid layout to prioritize critical portfolio exceptions:
 
 ### Global Filter Panel (Left Sidebar Anchor)
-* [cite_start]**Filters**: Sector, Stage, and Co-Investor dropdown selectors[cite: 32, 65].
+**Filters**: Sector, Stage, and Co-Investor dropdown selectors.
 
 ### Core Reporting Visuals
 | Layout Position | Visual Type | Data Fields / Metrics Shown | Purpose |
 | :--- | :--- | :--- | :--- |
-| **Top Banner** | **Multi-Row KPI Cards** | [cite_start]Total Portfolio Value, Total Equity Exposure, `[Total Variance MYR]`, `[Delayed Milestones Count]`, `[FM Contracts At Risk Count]`[cite: 64]. | [cite_start]Instant, 3-second overview of high-level portfolio health[cite: 64]. |
-| **Middle Left** | **Clustered Column & Line Combo** | [cite_start]*X-Axis*: Sector<br>*Columns*: `SUM(tamasuk_equity_myr)` <br>*Line*: `[Total Variance MYR]`[cite: 64]. | [cite_start]Directly contrasts deployed capital against financial overruns by sector[cite: 64]. |
-| **Middle Right** | **Matrix Table Heatmap** | [cite_start]*Rows*: `project_name`<br>*Columns*: `milestone_name`<br>*Values*: First of `milestone_status`[cite: 64]. | [cite_start]Color-coded status map (Green: Complete, Blue: In Progress, Red: Delayed) to identify construction delays instantly[cite: 64]. |
-| **Bottom Layer** | **Risk Data Table** | [cite_start]`project_name`, `asset_name`, `service_contract_vendor`, `days_to_service_expiry`, `fm_manager`[cite: 64]. | [cite_start]Sorted ascending by days remaining to isolate imminent contract renewal exposures[cite: 64]. |
+| **Top Banner** | **Multi-Row KPI Cards** | Total Portfolio Value, Total Equity Exposure, `[Total Variance MYR]`, `[Delayed Milestones Count]`, `[FM Contracts At Risk Count]`. | Instant, 3-second overview of high-level portfolio health. |
+| **Middle Left** | **Clustered Column & Line Combo** | *X-Axis*: Sector<br>*Columns*: `SUM(tamasuk_equity_myr)` <br>*Line*: `[Total Variance MYR]`. | Directly contrasts deployed capital against financial overruns by sector. |
+| **Middle Right** | **Matrix Table Heatmap** | *Rows*: `project_name`<br>*Columns*: `milestone_name`<br>*Values*: First of `milestone_status`. | Color-coded status map (Green: Complete, Blue: In Progress, Red: Delayed) to identify construction delays instantly. |
+| **Bottom Layer** | **Risk Data Table** | `project_name`, `asset_name`, `service_contract_vendor`, `days_to_service_expiry`, `fm_manager`. | Sorted ascending by days remaining to isolate imminent contract renewal exposures. |
 
 ---
 
 ## 5. Strategic Design Decision & UX Justification
-* [cite_start]**Design Decision**: **Exceptions-Only Visual Hierarchy**[cite: 67]. [cite_start]Healthy metrics and on-schedule projects use neutral slate tones[cite: 67]. [cite_start]High-contrast desaturated red alerts activate **only** when `overspent = TRUE` or `milestone_status = "Delayed"`[cite: 67].
-* [cite_start]**Business Justification**: Executives do not need to spend time reviewing healthy assets[cite: 67]. [cite_start]By focusing color exclusively on anomalies, the interface highlights financial and operational risks within seconds[cite: 67].
+
+***The Decision: Implement an "Exceptions-First" Executive Layout using a strict Z-pattern reading hierarchy and conditional color masking.The "Why" Behind the Layout & Charts: Executive leadership explicitly noted that they waste valuable time every morning manually digging through multiple Excel files just to find out what is going wrong before their 9:00 AM meeting. The dashboard layout is intentionally structured to guide a viewer's eyes to risks in under 3 seconds:  
+
+1) Primary Focus (Top-Left to Top-Right): High-level summary cards act as an immediate pulse check on overall portfolio value, total active equity exposure, and total aggregated overspent capital.
+
+2) Secondary Deep-Dive (Middle to Bottom): Instead of standard, dense data grids showing every single project metric, the visual charts (like the Milestone Progress Matrix and the FM Asset Table) are combined with strict conditional formatting boundaries.***
+
+---
+

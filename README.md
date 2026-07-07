@@ -23,11 +23,13 @@ This workspace is designed to transform isolated, manual departmental data silos
 
 ## Quickstart Workspace Execution Guide
 
-### 1. Environment Setup
-Ensure you have Python 3.11+ installed locally. Open your VS Code terminal and configure dependencies:
-```bash
-# Navigate to the Python Pipeline directory
+# 1. Initialize environment properties and packages
 cd part2_python_pipeline
-
-# Install the verified framework dependencies
 pip install -r requirements.txt
+
+# 2. Execute the data ingestion and transformation pipeline
+python main.py
+
+# 3. Initialize and boot the executive AI agent interface
+cd ../part4_ai_agent
+python agent_system.py
